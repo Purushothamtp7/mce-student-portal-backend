@@ -447,3 +447,4 @@ For questions or issues:
 5. **Integrate with frontend** - Connect with React application
 
 This backend provides a solid foundation for building modern web applications with the MERN stack!"# mce-student-portal-frontend" 
+"# mce-student-portal-backend" 
